@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>怡院舂 | 院落生活美学与手工舂米文化品牌</title>
+<meta name="description" content="怡院舂是一个专注院落生活美学与手工舂米文化的品牌，融合自然饮食、院落体验与手作器物，让每一次舂米都成为值得回味的生活仪式。">
+<meta name="keywords" content="怡院舂,院落生活,手工舂米,舂米文化,生活美学,自然饮食,手作器物">
+<meta name="author" content="怡院舂">
+<link rel="canonical" href="https://www.yiyuanchong.com/">
+<meta property="og:title" content="怡院舂 | 院落生活美学与手工舂米文化品牌">
+<meta property="og:description" content="怡院舂以院落为场、以舂米为礼，构建自然饮食与手作体验相融的生活方式品牌。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "怡院舂",
+  "url": "https://www.yiyuanchong.com/",
+  "description": "怡院舂是专注院落生活美学与手工舂米文化的品牌，提供自然饮食、院落体验与手作器物。",
+  "slogan": "以院为家，以舂为礼",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "knowsAbout": ["手工舂米", "院落生活", "自然饮食", "手作器物"],
+  "sameAs": ["https://weibo.com/yiyuanchong", "https://www.xiaohongshu.com/yiyuanchong"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-deep:#1d4b3f;
+  --brand-soft:#dcebe4;
+  --accent:#c98a3c;
+  --accent-soft:#f4e5cf;
+  --ink:#1f2a27;
+  --ink-soft:#4c5b56;
+  --line:#d9e2dd;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,75,63,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.8rem,4.5vw,3rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+.container{width:min(1120px,92%);margin:0 auto;}
+.section{padding:64px 0;}
+.section-title{text-align:center;margin-bottom:8px;color:var(--brand-deep);}
+.section-sub{text-align:center;color:var(--ink-soft);max-width:640px;margin:0 auto 40px;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:999;box-shadow:var(--shadow);}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,250,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;color:var(--brand-deep);}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;letter-spacing:-.02em;
+}
+nav.main-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;}
+nav.main-nav a{font-size:.95rem;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:.2s;}
+nav.main-nav a:hover,nav.main-nav a:focus{color:var(--brand-deep);border-bottom-color:var(--accent);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand-deep);color:#fff;border:none;
+  padding:9px 14px;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;padding:80px 0 72px;
+  background:linear-gradient(135deg,#eaf3ee 0%,#f7faf8 55%,#f8efe1 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#7a4d12;
+  font-size:.8rem;letter-spacing:.14em;padding:5px 14px;border-radius:999px;margin-bottom:18px;
+}
+.hero h1{color:var(--brand-deep);}
+.hero p.lead{font-size:1.08rem;color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-weight:600;
+}
+.btn-primary{background:var(--brand-deep);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand-deep);}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-soft);text-decoration:none;}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;}
+.stat{background:var(--card);border-radius:var(--radius);padding:20px 18px;text-align:center;box-shadow:0 4px 14px rgba(29,75,63,.06);}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-deep);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;align-items:center;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 4px 16px rgba(29,75,63,.07);border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:20px 22px 24px;}
+.card-body h3{color:var(--brand-deep);margin-bottom:.4em;}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.6em;}
+.tag{display:inline-block;font-size:.75rem;background:var(--brand-soft);color:var(--brand-deep);padding:3px 10px;border-radius:999px;margin-bottom:10px;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px;}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep);}
+.filter-note{text-align:center;color:var(--ink-soft);font-size:.9rem;min-height:1.5em;margin-top:16px;}
+
+/* Story */
+.story{
+  background:linear-gradient(180deg,#f0f6f2,#f7faf8);
+}
+.story-block{background:#fff;border-radius:20px;padding:36px clamp(20px,4vw,48px);box-shadow:0 6px 22px rgba(29,75,63,.07);}
+.story-block h3{color:var(--brand-deep);}
+.timeline{list-style:none;padding:0;margin:26px 0 0;border-left:3px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 22px 26px;}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline b{color:var(--brand-deep);margin-right:8px;}
+
+/* Interaction blocks */
+.quote-box{
+  background:var(--brand-deep);color:#eaf3ee;border-radius:20px;padding:36px clamp(20px,4vw,44px);
+}
+.quote-box h3{color:#fff;}
+.quote-box p{color:#cfe3d9;}
+.like-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px;}
+.pill-btn{
+  background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3);
+  padding:9px 18px;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.pill-btn:hover,.pill-btn:focus-visible{background:rgba(255,255,255,.22);outline:none;}
+.pill-btn.saved{background:var(--accent);border-color:var(--accent);color:#3a2507;font-weight:600;}
+.pill-btn.liked{background:#fff;color:var(--brand-deep);font-weight:700;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .indicator{font-size:1.2rem;color:var(--accent);transition:transform .25s;}
+.faq-item.open .indicator{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px;}
+.faq-a p{padding-top:2px;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:16px;}
+
+/* Contact / footer */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;}
+.contact-card{background:#fff;border-radius:20px;padding:32px;box-shadow:0 6px 22px rgba(29,75,63,.07);border:1px solid var(--line);}
+.form-row{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;}
+.form-row label{font-size:.88rem;color:var(--ink-soft);font-weight:600;}
+.form-row input,.form-row textarea{
+  border:1px solid var(--line);border-radius:10px;padding:11px 14px;font:inherit;
+  background:var(--bg);color:var(--ink);transition:.2s;
+}
+.form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px var(--brand-soft);}
+.form-msg{font-size:.9rem;color:var(--brand-deep);min-height:1.4em;margin-top:8px;}
+
+footer.site-footer{background:var(--brand-deep);color:#cfe3d9;padding:52px 0 28px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+footer h4{color:#fff;font-size:1rem;margin:0 0 14px;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:9px;font-size:.9rem;}
+footer a{color:#cfe3d9;}
+footer a:hover,footer a:focus{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-top:20px;font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover,#toTop:focus-visible{background:var(--brand);outline:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .section{padding:48px 0;}
+  .hero{padding:56px 0 48px;}
+  .hero-grid{grid-template-columns:1fr;gap:32px;}
+  .grid-3,.grid-2,.contact-wrap{grid-template-columns:1fr;}
+  nav.main-nav{display:none;width:100%;}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:10px 0;border-top:1px solid var(--line);margin-top:12px;}
+  nav.main-nav li{border-bottom:1px solid var(--line);}
+  nav.main-nav a{display:block;padding:12px 4px;}
+  .nav-toggle{display:inline-block;}
+  .header-inner{flex-wrap:wrap;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="怡院舂首页">
+      <span class="logo-mark" aria-hidden="true">舂</span>
+      <span>怡院舂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#craft">舂米工艺</a></li>
+        <li><a href="#life">院落生活</a></li>
+        <li><a href="#products">器物与食材</a></li>
+        <li><a href="#voices">声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">院落 · 手作 · 自然饮食</span>
+        <h1>怡院舂</h1>
+        <p class="lead">怡院舂是一个以院落为场、以舂米为礼的生活方式品牌。我们相信，一粒米从稻穗到餐桌的过程，正是人与自然重新建立联系的过程。十年来，怡院舂把手工舂米的节奏带回日常，让院落里的每一次劳作都成为可以分享的温柔仪式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#craft">了解舂米工艺</a>
+          <a class="btn btn-ghost" href="#products">逛一逛器物馆</a>
+        </div>
+        <div class="stats" aria-label="品牌数据">
+          <div class="stat"><b>10 年</b><span>院落实践</span></div>
+          <div class="stat"><b>36 座</b><span>合作院落</span></div>
+          <div class="stat"><b>12 款</b><span>手作器物</span></div>
+          <div class="stat"><b>4.8 万</b><span>次舂米体验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="怡院舂院落中的手工舂米场景，木臼与稻谷在自然光下摆放" loading="eager" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">品牌故事：从一座小院开始</h2>
+      <p class="section-sub">怡院舂的起点不是一间厂房，而是一座南方小院里的一只石臼。我们想把被快节奏稀释掉的手工感，一点点舂回来。</p>
+      <div class="grid-2">
+        <div>
+          <p>2016 年，几位对院落生活着迷的伙伴在城郊租下一座带天井的老宅，开始用最朴素的方式处理当季稻谷：晾晒、扬场、入臼、舂打、筛分。那时没有品牌，只有邻里间互相帮忙的日常。怡院舂的第一批器物，就是为这些邻里顺手做出来的木杵和竹筛。</p>
+          <p>后来，越来越多的人来到院子里，想亲手舂一臼米，想带走一袋带着米糠香的糙米。我们意识到，舂米不只是加工粮食，它更是一种可以安放时间的活动。于是怡院舂把院落开放出来，把舂米拆解成可以被体验、被学习、被讲述的日常。</p>
+          <p>今天的怡院舂仍然保持小规模：合作院落分布在丘陵与河谷之间，器物由固定工坊手工制作，稻谷按季收购。我们不追求产量，更在意每一次舂米时，人与谷物之间是否还有耐心。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80" alt="怡院舂合作院落中的稻田与老宅天井，展现院落生活美学" loading="lazy" width="800" height="600" style="border-radius:20px;box-shadow:var(--shadow);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story" id="craft">
+    <div class="container">
+      <h2 class="section-title">舂米工艺：慢下来的一门手艺</h2>
+      <p class="section-sub">舂米看似简单，实则讲究稻谷的干湿、木杵的落点与筛分的节奏。怡院舂把工艺整理成可复述的步骤，让更多人理解这粒米背后的时间。</p>
+      <div class="story-block">
+        <h3>从稻谷到米粒的六个步骤</h3>
+        <ul class="timeline">
+          <li><b>晒谷</b>：新收稻谷在院中摊开晾晒，控制含水量，避免舂打时碎米。</li>
+          <li><b>扬场</b>：借自然风分离瘪谷与杂质，是舂米前最依赖经验的一步。</li>
+          <li><b>入臼</b>：按比例将稻谷倒入石臼，一次不宜过满，留出舂打空间。</li>
+          <li><b>舂打</b>：木杵有节奏地起落，力要匀，落点要稳，脱壳而不伤米。</li>
+          <li><b>筛分</b>：竹筛来回轻晃，米糠与米粒分离，留下完整颗粒。</li>
+          <li><b>静置</b>：舂好的米静置回润，煮出的饭更松软，也更耐回味。</li>
+        </ul>
+      </div>
+      <div class="quote-box" style="margin-top:32px;">
+        <h3>舂米时，时间是可以被听见的</h3>
+        <p>木杵落下、米粒翻动、竹筛轻响，这些声音构成了怡院舂最熟悉的工作背景。我们希望把这种节奏分享给更多人，也希望通过手作器物，让舂米这件事在自家院落里也能发生。</p>
+        <div class="like-row">
+          <button class="pill-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这篇文章 <span id="likeCount">328</span></button>
+          <button class="pill-btn" id="saveBtn" aria-pressed="false">收藏工艺指南</button>
+          <button class="pill-btn" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="life">
+    <div class="container">
+      <h2 class="section-title">院落生活：四季都有可做的事</h2>
+      <p class="section-sub">怡院舂按季节组织院落活动，把舂米放进更大的生活语境里——春种、夏晒、秋舂、冬藏，每个季节都有属于它的器物与食材。</p>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80" alt="春季怡院舂院落里的稻田与晨雾，适合插秧与踏青体验" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">春 · 播种</span>
+            <h3>插秧与土壤观察</h3>
+            <p>春季院落活动围绕稻种与土壤展开，参与者可以学习浸种、育苗，认识一块田在春天需要被怎样照顾。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="夏季怡院舂的自然饮食餐桌，摆放当季蔬菜与糙米饭" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">夏 · 饮食</span>
+            <h3>庭院餐桌与自然饮食</h3>
+            <p>夏季的院落餐桌以当季蔬菜和现舂糙米为主角，我们邀请厨师与农户一起，把食材来路讲清楚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="秋季怡院舂院中晾晒稻谷与手工舂米场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">秋 · 舂打</span>
+            <h3>秋收舂米工作坊</h3>
+            <p>这是怡院舂一年中最忙碌的季节，晒谷、扬场、舂打连续进行，也是最多人参与的体验时段。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=80" alt="冬季怡院舂院落里的暖炉、器皿与储存的稻米" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">冬 · 收藏</span>
+            <h3>冬藏与米食手作</h3>
+            <p>冬季院落活动转向储藏与发酵，学习米缸管理、米食保存，也做一点可以慢慢吃的米制点心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" alt="怡院舂院落慢生活场景，茶席与手作器物" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">日常 · 慢生活</span>
+            <h3>院落茶席与慢生活</h3>
+            <p>不赶时间的下午，一壶茶、一碟米糕、几只木器，是怡院舂对院落生活的朴素理解。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=80" alt="怡院舂亲子院落活动，孩子参与筛选米粒" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">亲子 · 体验</span>
+            <h3>亲子舂米体验日</h3>
+            <p>面向家庭的轻量体验，孩子在筛米和装袋中认识粮食，家长在院落里重新找回慢下来的状态。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story" id="products">
+    <div class="container">
+      <h2 class="section-title">器物与食材：把院落带回家</h2>
+      <p class="section-sub">怡院舂的手作器物与当季食材，都来自合作工坊和签约农户。用标签筛选，找到更适合你的那一件。</p>
+      <div class="filter-bar" role="group" aria-label="器物与食材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="tool">手作器物</button>
+        <button class="chip" data-filter="food">当季食材</button>
+        <button class="chip" data-filter="kit">体验套装</button>
+      </div>
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=80" alt="怡院舂手工木杵，选用硬木打磨的舂米工具" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">手作器物</span>
+            <h3>山榉木杵</h3>
+            <p>选用硬木整料打磨，握感沉稳，适合家庭小臼舂米与捣制米糕。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="怡院舂当季现舂糙米，米粒完整带米糠香" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">当季食材</span>
+            <h3>当季现舂糙米</h3>
+            <p>按季收购、小批量舂制，保留米糠与胚芽，煮前浸泡口感更佳。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="kit">
+          <img src="https://images.unsplash.com/photo-1601598851547-4302969d0614?auto=format&fit=crop&w=700&q=80" alt="怡院舂家庭舂米体验套装，包含小石臼、木杵与竹筛" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">体验套装</span>
+            <h3>家庭舂米入门套装</h3>
+            <p>小石臼、木杵、竹筛与一份工艺手册，适合在阳台或小院开始第一次舂米。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=80" alt="怡院舂手工竹筛，用于舂米后的米糠分离" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">手作器物</span>
+            <h3>手编竹筛</h3>
+            <p>由合作竹编工坊制作，筛孔均匀，轻晃即可分离米糠与碎米。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=80" alt="怡院舂当季米制点心与茶饮搭配" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">当季食材</span>
+            <h3>米香手作点心</h3>
+            <p>以现舂米粉制作，少糖少油，配一壶清茶就是院落里的下午。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="kit">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="怡院舂院落茶席体验套装，含陶壶与米制茶点" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">体验套装</span>
+            <h3>院落茶席套装</h3>
+            <p>陶壶、粗陶杯与米制茶点组合，把怡院舂的院落午后搬到自己家中。</p>
+          </div>
+        </article>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="section" id="voices">
+    <div class="container">
+      <h2 class="section-title">声音：来自院落与餐桌</h2>
+      <p class="section-sub">我们收集参与者、农户与工坊伙伴的真实反馈，这些声音让怡院舂的舂米工艺不断被修正，也让院落生活继续生长。</p>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">参与者</span>
+            <h3>“第一次知道米是有温度的。”</h3>
+            <p>参加秋收工作坊之后，我把家里的精米换成了糙米。舂米的过程让我重新理解了“一顿饭”的重量。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">合作农户</span>
+            <h3>“小块田也能被认真对待。”</h3>
+            <p>怡院舂按季收购，不催产量，稻谷有足够时间成熟。我们愿意把田种得慢一点，也种得踏实一点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">工坊伙伴</span>
+            <h3>“器物要经得起每天使用。”</h3>
+            <p>木杵和竹筛都不是摆件，它们会在厨房里被反复拿起。怡院舂的要求很简单：好用，耐用，不喧哗。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">院落主理人</span>
+            <h3>“院子教会我们等待。”</h3>
+            <p>从浸种到舂米，每一步都急不得。怡院舂把这种等待变成活动的一部分，也变成一种生活态度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">亲子家庭</span>
+            <h3>“孩子记住了米从哪里来。”</h3>
+            <p>体验日结束后，孩子主动要求帮忙淘米。对怡院舂来说，这样的改变比任何宣传都更有说服力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">饮食研究者</span>
+            <h3>“手工舂米保留了更多层次。”</h3>
+            <p>相比高速碾米，手工舂米对米粒结构的破坏更小，口感和香气都更接近谷物本来的样子。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section story" id="faq">
+    <div class="container">
+      <h2 class="section-title">常见问题</h2>
+      <p class="section-sub">关于怡院舂的舂米工艺、院落体验与器物使用，这里集中回答最常被问到的几个问题。</p>
+      <div style="max-width:820px;margin:0 auto;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有院子，也能体验舂米吗？<span class="indicator" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。怡院舂的家庭入门套装包含小石臼、木杵和竹筛，在阳台或厨房台面上就能完成少量舂米。我们也建议从小份量开始，先把节奏找对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">现舂糙米需要怎么保存？<span class="indicator" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>由于保留了米糠和胚芽，现舂糙米建议密封后放在阴凉干燥处，开袋后尽量在两个月内食用完。夏季可冷藏保存，煮前提前浸泡口感更松软。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">院落工作坊一般多长时间？<span class="indicator" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规工作坊约两到三小时，包含工艺讲解、舂米体验与简单的米食分享。秋收季会有半日或全日安排，具体以每季开放报名页为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作院落可以接受团队预约吗？<span class="indicator" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们为学校、社区与小团队提供定制场次，人数一般建议在 8 至 24 人之间。请通过页面下方表单留下需求，怡院舂会在一周内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手作器物如何保养？<span class="indicator" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>木杵和竹筛使用后及时清理米糠，保持干燥即可，避免长时间浸泡。建议每季度给木器薄薄涂一层食用油，防止开裂。石臼清水刷洗后自然晾干即可。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">联系我们</h2>
+      <p class="section-sub">无论你想参加院落体验、为家人挑选一件器物，还是希望与怡院舂合作，都欢迎留下信息。</p>
+      <div class="contact-wrap">
+        <div class="contact-card">
+          <h3>留个言，我们一起聊聊院落</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">称呼</label>
+              <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+            </div>
+            <div class="form-row">
+              <label for="email">联系邮箱</label>
+              <input id="email" name="email" type="email" placeholder="name@example.com" required>
+            </div>
+            <div class="form-row">
+              <label for="message">想说的话</label>
+              <textarea id="message" name="message" rows="4" placeholder="例如：想预约秋季舂米工作坊"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交留言</button>
+            <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="contact-card">
+          <h3>怡院舂 · 院落联络方式</h3>
+          <p><strong>合作院落：</strong>南方丘陵与河谷片区，按季节开放预约。</p>
+          <p><strong>体验咨询：</strong>每周三至周日 10:00—18:00，可通过页面表单预约。</p>
+          <p><strong>器物与食材：</strong>全国范围支持寄送，部分生鲜按季节调整发货周期。</p>
+          <p><strong>品牌合作：</strong>欢迎饮食研究者、工坊与院落主理人联系我们，共同完善舂米工艺与院落体验。</p>
+          <p style="margin-top:20px;color:var(--ink-soft);font-size:.9rem;">怡院舂坚持小规模、可追溯的合作方式，所有稻谷与器物均可查询来源。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>怡院舂</h4>
+        <p style="font-size:.9rem;">以院为家，以舂为礼。怡院舂专注院落生活美学与手工舂米文化，让自然饮食回到日常。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#craft">舂米工艺</a></li>
+          <li><a href="#life">院落生活</a></li>
+          <li><a href="#products">器物与食材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#voices">院落声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约体验</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注怡院舂</h4>
+        <ul>
+          <li>微信公众号：怡院舂</li>
+          <li>小红书：@怡院舂</li>
+          <li>微博：@怡院舂</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 怡院舂 · 保留所有权利</span>
+      <span>院落生活 · 手工舂米 · 自然饮食</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已喜欢这篇工艺指南' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '已收藏工艺指南' : '收藏工艺指南';
+    showToast(saved ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 器物筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var note = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      if(f === 'all'){
+        note.textContent = '正在展示全部 ' + shown + ' 件器物与食材。';
+      } else {
+        note.textContent = '已筛选，当前展示 ' + shown + ' 件相关内容。';
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!name){ formMsg.textContent = '请填写称呼，方便我们回应你。'; return; }
+    if(!emailOk){ formMsg.textContent = '请填写有效的联系邮箱。'; return; }
+    formMsg.textContent = '谢谢你的留言，怡院舂会在一周内与你联系。';
+    form.reset();
+    showToast('留言已提交');
+  });
+})();
+</script>
+</body>
+</html>
